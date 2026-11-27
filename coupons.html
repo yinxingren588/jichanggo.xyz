@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>优惠码专区 - 机场GO (jichanggo.xyz)</title>
+  <meta name="description" content="机场GO 专属优惠码汇总页，包含隐形人、暮光加速、微风网络、飞猫云、光速云、宇宙云等 16 家机场折扣码，一键复制直达官网。" />
+  <link rel="stylesheet" href="assets/css/style.css" />
+</head>
+<body>
+  <header class="site-header">
+    <div class="container navbar">
+      <a href="index.html" class="brand">
+        <span class="brand-logo">GO</span>
+        <span>机场GO</span>
+        <span class="brand-badge">jichanggo.xyz</span>
+      </a>
+      <nav id="navLinks" class="nav-links">
+        <a href="index.html" class="nav-link">首页</a>
+        <a href="rankings.html" class="nav-link">榜单</a>
+        <a href="compare.html" class="nav-link">横向对比</a>
+        <a href="coupons.html" class="nav-link active">优惠码</a>
+        <a href="downloads.html" class="nav-link">下载</a>
+        <a href="tools.html" class="nav-link">工具</a>
+        <a href="guides.html" class="nav-link">教程</a>
+      </nav>
+      <div class="nav-actions">
+        <button id="themeToggle" class="icon-btn" type="button" aria-label="切换主题">🌙</button>
+        <button id="mobileMenuBtn" class="icon-btn mobile-menu-btn" type="button" aria-label="打开菜单">☰</button>
+      </div>
+    </div>
+  </header>
+
+  <section class="page-banner">
+    <div class="container">
+      <div class="breadcrumb">
+        <a href="index.html">首页</a>
+        <span>/</span>
+        <span>优惠码专区</span>
+      </div>
+      <h1 style="margin:0 0 8px;">机场优惠码聚合专区</h1>
+      <p id="couponCount" style="margin:0;color:var(--text-secondary);">当前共收录 16 家提供专属优惠码的机场</p>
+    </div>
+  </section>
+
+  <main class="section">
+    <div class="container">
+      <div class="table-wrap">
+        <table class="data-table">
+          <thead>
+            <tr>
+              <th>机场品牌</th>
+              <th>线路类型</th>
+              <th>专属优惠码</th>
+              <th>使用说明</th>
+              <th>快捷操作</th>
+            </tr>
+          </thead>
+          <tbody id="couponTableBody"></tbody>
+        </table>
+      </div>
+    </div>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-bottom" style="padding-top:0;">
+        <span>© 2026 机场GO (jichanggo.xyz)</span>
+        <span><a href="index.html" style="color:var(--primary);">返回机场导航首页 →</a></span>
+      </div>
+    </div>
+  </footer>
+
+  <button id="backToTop" class="back-to-top" type="button" aria-label="回到顶部">↑</button>
+
+  <script src="data/airports.js"></script>
+  <script src="assets/js/app.js"></script>
+</body>
+</html>

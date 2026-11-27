@@ -1,0 +1,98 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>34 家机场横向对比表 - 机场GO (jichanggo.xyz)</title>
+  <meta name="description" content="机场GO 全量 34 家机场横向对比表，一站式对比综合评分、线路架构、覆盖地区、流媒体与 AI 解锁及专属优惠码。" />
+  <link rel="stylesheet" href="assets/css/style.css" />
+</head>
+<body>
+  <header class="site-header">
+    <div class="container navbar">
+      <a href="index.html" class="brand">
+        <span class="brand-logo">GO</span>
+        <span>机场GO</span>
+        <span class="brand-badge">jichanggo.xyz</span>
+      </a>
+      <nav id="navLinks" class="nav-links">
+        <a href="index.html" class="nav-link">首页</a>
+        <a href="rankings.html" class="nav-link">榜单</a>
+        <a href="compare.html" class="nav-link active">横向对比</a>
+        <a href="coupons.html" class="nav-link">优惠码</a>
+        <a href="downloads.html" class="nav-link">下载</a>
+        <a href="tools.html" class="nav-link">工具</a>
+        <a href="guides.html" class="nav-link">教程</a>
+      </nav>
+      <div class="nav-actions">
+        <button id="themeToggle" class="icon-btn" type="button" aria-label="切换主题">🌙</button>
+        <button id="mobileMenuBtn" class="icon-btn mobile-menu-btn" type="button" aria-label="打开菜单">☰</button>
+      </div>
+    </div>
+  </header>
+
+  <section class="page-banner">
+    <div class="container">
+      <div class="breadcrumb">
+        <a href="index.html">首页</a>
+        <span>/</span>
+        <span>横向对比</span>
+      </div>
+      <h1 style="margin:0 0 8px;">34 家机场全量横向对比</h1>
+      <p style="margin:0;color:var(--text-secondary);">一屏查看线路架构、地区覆盖、解锁能力与优惠码，支持实时搜索与只看优惠码筛选</p>
+    </div>
+  </section>
+
+  <main class="section">
+    <div class="container">
+      <div class="toolbar">
+        <div class="toolbar-top">
+          <div class="search-box">
+            <span class="search-icon">🔍</span>
+            <input id="compareSearch" type="search" placeholder="输入机场名称、线路（如 IEPL）或优惠码筛选..." />
+          </div>
+          <label style="display:inline-flex;align-items:center;gap:8px;font-size:0.9rem;cursor:pointer;">
+            <input id="compareOnlyCoupon" type="checkbox" />
+            <span>仅显示带优惠码 (16 家)</span>
+          </label>
+          <button id="exportCompareCsv" type="button" class="btn btn-outline btn-sm">导出 CSV 表格</button>
+        </div>
+      </div>
+
+      <div class="table-wrap">
+        <table class="data-table">
+          <thead>
+            <tr>
+              <th>#</th>
+              <th>机场品牌</th>
+              <th>起步月付</th>
+              <th>按 G 计算</th>
+              <th>年付折合</th>
+              <th>流量跨度</th>
+              <th>峰值 / 延迟</th>
+              <th>线路架构</th>
+              <th>优惠码</th>
+              <th>操作</th>
+            </tr>
+          </thead>
+          <tbody id="compareTableBody"></tbody>
+        </table>
+      </div>
+    </div>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-bottom" style="padding-top:0;">
+        <span>© 2026 机场GO (jichanggo.xyz)</span>
+        <span><a href="index.html" style="color:var(--primary);">返回机场导航首页 →</a></span>
+      </div>
+    </div>
+  </footer>
+
+  <button id="backToTop" class="back-to-top" type="button" aria-label="回到顶部">↑</button>
+
+  <script src="data/airports.js"></script>
+  <script src="assets/js/app.js"></script>
+</body>
+</html>

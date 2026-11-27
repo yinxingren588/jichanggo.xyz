@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>测评方法与评分体系 - 机场GO (jichanggo.xyz)</title>
+  <meta name="description" content="公开机场GO的综合评分公式、晚高峰测试流程、原生住宅IP验证方法与1.0x真实倍率核查标准。" />
+  <link rel="stylesheet" href="assets/css/style.css" />
+</head>
+<body>
+  <header class="site-header">
+    <div class="container navbar">
+      <a href="index.html" class="brand">
+        <span class="brand-logo">GO</span>
+        <span>机场GO</span>
+        <span class="brand-badge">jichanggo.xyz</span>
+      </a>
+      <nav id="navLinks" class="nav-links">
+        <a href="index.html" class="nav-link">首页</a>
+        <a href="rankings.html" class="nav-link">榜单</a>
+        <a href="compare.html" class="nav-link">横向对比</a>
+        <a href="coupons.html" class="nav-link">优惠码</a>
+        <a href="downloads.html" class="nav-link">下载</a>
+        <a href="tools.html" class="nav-link">工具</a>
+        <a href="guides.html" class="nav-link">教程</a>
+      </nav>
+      <div class="nav-actions">
+        <button id="themeToggle" class="icon-btn" type="button" aria-label="切换主题">🌙</button>
+        <button id="mobileMenuBtn" class="icon-btn mobile-menu-btn" type="button" aria-label="打开菜单">☰</button>
+      </div>
+    </div>
+  </header>
+
+  <section class="page-banner">
+    <div class="container">
+      <div class="breadcrumb">
+        <a href="index.html">首页</a>
+        <span>/</span>
+        <span>测评方法</span>
+      </div>
+      <h1 style="margin:0 0 8px;">机场GO 测评方法与评分体系</h1>
+      <p style="margin:0;color:var(--text-secondary);">透明、可复现的评估标准，拒绝只看纸面测速图</p>
+    </div>
+  </section>
+
+  <main class="section">
+    <div class="container">
+      <div class="panel prose" style="max-width:880px;margin:0 auto;">
+        <div class="tldr-box">
+          <strong>核心公式：</strong>综合评分 = 稳定性 (40%) + 速度表现 (30%) + 性价比 (15%) + 解锁与售后 (15%)。
+        </div>
+
+        <h2>一、四大评分维度权重说明</h2>
+        <ul>
+          <li><strong>稳定性 (40%)</strong>：重点考察晚高峰（20:00 - 23:00）在电信、联通、移动三网环境下的连通率、丢包率及 SLA 在线率。</li>
+          <li><strong>速度表现 (30%)</strong>：关注单线程拉取速度、峰值吞吐能力（最高 2.5Gbps）以及 YouTube 4K/8K 视频秒开与拖动缓冲表现。</li>
+          <li><strong>性价比 (15%)</strong>：综合对比起步月付门槛、年付轻量折合月价、永久买断包单 GB 成本、是否坚持 1.0x 真实倍率以及是否提供优惠码。</li>
+          <li><strong>解锁与售后 (15%)</strong>：核验节点对 Netflix、Disney+、TikTok、ChatGPT、Claude、Gemini 的解锁率，以及全平台客户端兼容性。</li>
+        </ul>
+
+        <h2>二、为什么我们特别强调“1.0x 真实倍率”与“设备数”？</h2>
+        <p>部分低价机场表面单价很低，但实际在热门香港、日本节点设置了 2x 甚至 5x 流量倍率，导致实际可用流量大打折扣。本站收录的 34 家品牌均明确标注 <strong>1.0x 真实倍率</strong>，且周期套餐普遍不限制同时在线设备数，方便家庭多设备与软路由使用。</p>
+
+        <h2>三、给用户的实测建议</h2>
+        <p>任何线上参考数据都无法完全替代你本地宽带的实际路由体验。我们建议先通过 <a href="compare.html" style="color:var(--primary);font-weight:600;">横向对比表</a> 筛选出 2-3 家备选，购买首月套餐并在晚高峰时段实测后再决定长期续费。</p>
+      </div>
+    </div>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-bottom" style="padding-top:0;">
+        <span>© 2026 机场GO (jichanggo.xyz)</span>
+        <span><a href="rankings.html" style="color:var(--primary);">查看多维度榜单 →</a></span>
+      </div>
+    </div>
+  </footer>
+
+  <button id="backToTop" class="back-to-top" type="button" aria-label="回到顶部">↑</button>
+
+  <script src="assets/js/app.js"></script>
+</body>
+</html>

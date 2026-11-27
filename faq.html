@@ -1,0 +1,103 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>常见问题大全（20问）与故障排查 - 机场GO (jichanggo.xyz)</title>
+  <meta name="description" content="机场GO 20 个高频常见问答与故障排查手册：订阅导入、晚高峰卡顿、TUN模式、ChatGPT 报错、买断包与优惠码使用指南。" />
+  <link rel="stylesheet" href="assets/css/style.css" />
+</head>
+<body>
+  <header class="site-header">
+    <div class="container navbar">
+      <a href="index.html" class="brand">
+        <span class="brand-logo">GO</span>
+        <span>机场GO</span>
+        <span class="brand-badge">jichanggo.xyz</span>
+      </a>
+      <nav id="navLinks" class="nav-links">
+        <a href="index.html" class="nav-link">首页</a>
+        <a href="rankings.html" class="nav-link">榜单</a>
+        <a href="compare.html" class="nav-link">横向对比</a>
+        <a href="coupons.html" class="nav-link">优惠码</a>
+        <a href="downloads.html" class="nav-link">下载</a>
+        <a href="tools.html" class="nav-link">工具</a>
+        <a href="guides.html" class="nav-link">教程</a>
+      </nav>
+      <div class="nav-actions">
+        <button id="themeToggle" class="icon-btn" type="button" aria-label="切换主题">🌙</button>
+        <button id="mobileMenuBtn" class="icon-btn mobile-menu-btn" type="button" aria-label="打开菜单">☰</button>
+      </div>
+    </div>
+  </header>
+
+  <section class="page-banner">
+    <div class="container">
+      <div class="breadcrumb">
+        <a href="index.html">首页</a>
+        <span>/</span>
+        <span>常见问题与故障排查</span>
+      </div>
+      <h1 style="margin:0 0 8px;">常见问题大全（20 问）与故障排查</h1>
+      <p style="margin:0;color:var(--text-secondary);">新手从购买、导入订阅、客户端调优到日常疑难杂症的一站式解答</p>
+    </div>
+  </section>
+
+  <main class="section">
+    <div class="container" style="display:grid;gap:24px;">
+      <div class="toolbar">
+        <div class="toolbar-top">
+          <div class="search-box">
+            <span class="search-icon">🔍</span>
+            <input id="faqSearch" type="search" placeholder="搜索常见问题关键词（如：TUN模式、ChatGPT、买断、重置、系统时间）..." />
+          </div>
+          <div style="display:flex;gap:8px;">
+            <button id="faqExpandAll" type="button" class="btn btn-outline btn-sm">展开全部</button>
+            <button id="faqCollapseAll" type="button" class="btn btn-outline btn-sm">收起全部</button>
+          </div>
+        </div>
+      </div>
+      <div class="panel">
+        <h2 class="sidebar-widget-title" style="font-size:1.18rem;">一、选购与套餐常见问答（1-10）</h2>
+        <details class="faq-item" open><summary>1. 第一次买机场，建议选月付还是年付？<span>+</span></summary><p>首次购买任何机场都建议先选月付或小周期套餐测试 1-2 周，确认你所在地区宽带（电信/联通/移动）在晚高峰 20:00-23:00 的表现稳定后再考虑年付。</p></details>
+        <details class="faq-item"><summary>2. IEPL / IPLC 专线和普通中转有什么区别？<span>+</span></summary><p>IEPL/IPLC 通过运营商内网专线跨境传输，不过公网拥堵路由，晚高峰丢包极低、延迟更稳；普通中转性价比高，适合日常轻中度浏览。</p></details>
+        <details class="faq-item"><summary>3. 什么是“1.0x 真实倍率”？<span>+</span></summary><p>1.0x 倍率意味着你实际使用 1GB 流量，账户里就扣除 1GB 流量，不存在部分低价机场对热门专线节点偷偷设置 2x、3x 扣费的套路。</p></details>
+        <details class="faq-item"><summary>4. 永久不限时买断包真的永不过期吗？<span>+</span></summary><p>是的，只要套餐内的总流量没有消耗完就一直有效，非常适合每月用量低于 30GB 或作为“第二备用机场”长期保活。</p></details>
+        <details class="faq-item"><summary>5. 买断包和周期套餐的设备数限制一样吗？<span>+</span></summary><p>本站收录的 34 家机场周期套餐普遍不限同时在线设备数；但个别买断包（如隐形人买断包限 1-3 台、浪网 180G 独立 IP 包限 1 台）有明确设备数限制，下单前可在详情页查看。</p></details>
+        <details class="faq-item"><summary>6. 优惠码在哪里填写？可以叠加年付折扣吗？<span>+</span></summary><p>进入机场官网下单结算页后，在「优惠码 / Coupon」输入框粘贴本站提供的优惠码点击验证即可。部分品牌支持与年付自带折扣叠加，具体以结算页实时显示为准。</p></details>
+        <details class="faq-item"><summary>7. 为什么建议“主力机场 + 备用机场”组合？<span>+</span></summary><p>任何一家机场都可能遇到节点维护或运营商临时波动。主力选择专线旗舰保障日常速度，再备一个高性价比年付小包或买断包，可确保工作不断线。</p></details>
+        <details class="faq-item"><summary>8. 什么是“双 ISP / 原生住宅 IP”？<span>+</span></summary><p>相比普通数据中心机房 IP，双 ISP 或美国家宽住宅 IP 的风控评分极低，访问 ChatGPT、Claude、TikTok 及海外电商后台时更不容易触发验证码或封号。</p></details>
+        <details class="faq-item"><summary>9. 流量用完了怎么办？需要等下个月吗？<span>+</span></summary><p>大多数机场都在后台提供「流量重置包」功能（部分品牌如 Firefly、边缘节点、速界等重置仅需 ¥10-¥15），无需等到下月重置即可恢复流量。</p></details>
+        <details class="faq-item"><summary>10. 支持哪些支付方式？<span>+</span></summary><p>主流机场通常支持支付宝、微信支付以及 USDT 等加密货币支付，部分机场仅在特定金额档位开放对应通道。</p></details>
+      </div>
+
+      <div class="panel">
+        <h2 class="sidebar-widget-title" style="font-size:1.18rem;">二、客户端使用与故障排查（11-20）</h2>
+        <details class="faq-item"><summary>11. 导入订阅后提示网络错误或无法打开任何网页？<span>+</span></summary><p>第一步先核对电脑或手机的<strong>系统时间</strong>是否准确（误差超过 2 分钟会导致 TLS 握手失败）；第二步尝试在客户端点击「更新订阅」；第三步关闭浏览器内冲突的代理插件。</p></details>
+        <details class="faq-item"><summary>12. 为什么客户端测速延迟很低，实际看视频却卡？<span>+</span></summary><p>客户端 Ping 值通常只反映你到国内入口的延迟，不代表跨境落地速度。建议直接打开 YouTube 4K 播放并观察「详细统计信息」中的真实连接速率。</p></details>
+        <details class="faq-item"><summary>13. 规则模式（Rule）和全局模式（Global）选哪个？<span>+</span></summary><p>日常使用务必选择<strong>规则模式（Rule）</strong>，让国内网站与微信/支付宝直连、海外网站走代理，既快又省流量；仅在规则未覆盖的小众海外软件时临时切换全局。</p></details>
+        <details class="faq-item"><summary>14. 终端命令行（Git / npm / Python）不走代理怎么办？<span>+</span></summary><p>桌面端 Clash Verge Rev 默认只开启 HTTP 系统代理，命令行工具可能不读取系统代理。只需在设置中开启 <strong>TUN 模式（虚拟网卡）</strong>即可让全局流量包括终端与游戏走代理。</p></details>
+        <details class="faq-item"><summary>15. 打开 ChatGPT 提示 Access Denied 或无法登录？<span>+</span></summary><p>请避开香港节点，手动切换到<strong>日本、新加坡、美国或台湾</strong>节点，并清理浏览器缓存或使用无痕窗口重试。</p></details>
+        <details class="faq-item"><summary>16. Netflix 只能看自制剧，搜不到热门电影怎么办？<span>+</span></summary><p>说明当前节点未解锁完整剧库。请切换至标有「流媒体全解锁」的香港、新加坡、台湾或日本节点后重新刷新 Netflix。</p></details>
+        <details class="faq-item"><summary>17. 订阅链接泄露了怎么办？<span>+</span></summary><p>立即登录机场官网个人中心，点击「重置订阅链接（Reset Token）」，旧链接会立刻失效，然后把新链接重新导入你的设备即可。</p></details>
+        <details class="faq-item"><summary>18. 手机端开启小火箭/Clash 后耗电明显增加？<span>+</span></summary><p>建议在移动端关闭不必要的频繁后台测速，或选用支持 <strong>Sing-box 内核</strong> 的客户端，内存与功耗表现会更好。</p></details>
+        <details class="faq-item"><summary>19. 软路由（OpenWrt）可以使用这些机场吗？<span>+</span></summary><p>可以。本站 34 家机场均兼容 Clash/Mihomo 与 Sing-box 标准订阅，可直接在 OpenWrt 的 OpenClash、Nikki 或 HomeProxy 插件中导入。</p></details>
+        <details class="faq-item"><summary>20. 机场官网打不开怎么办？<span>+</span></summary><p>部分机场主域名可能因地区 DNS 污染无法直连，建议收藏本站作为导航入口，通过本站的直达链接访问最新可用入口。</p></details>
+      </div>
+    </div>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-bottom" style="padding-top:0;">
+        <span>© 2026 机场GO (jichanggo.xyz)</span>
+        <span><a href="index.html" style="color:var(--primary);">返回机场导航首页 →</a></span>
+      </div>
+    </div>
+  </footer>
+
+  <button id="backToTop" class="back-to-top" type="button" aria-label="回到顶部">↑</button>
+
+  <script src="assets/js/app.js"></script>
+</body>
+</html>
