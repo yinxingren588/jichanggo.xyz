@@ -4,6 +4,6 @@
   "private": true,
   "description": "机场GO (jichanggo.xyz) — 静态博客框架",
   "scripts": {
-    "build": "echo Static site ready"
+    "build": "node scripts/build.mjs"
   }
 }
